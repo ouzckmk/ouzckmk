@@ -1,19 +1,19 @@
-### Hey, I'm Oğuzhan (just call me Ogi)
+Hey, I'm Oğuzhan.
 
-I'm here purely for fun — no grand roadmap, no pressure, just roaming around and tinkering with whatever catches my eye.
+I enjoy exploring technology, experimenting with AI, and building useful things.
 
-I love solving computer problems. If nothing's broken, I'll gladly break it myself. If it accidentally starts working again, I'll probably break it one more time just to be sure.
+Mostly interested in Linux, Rust, Python, open-source projects, and games.
 
-**Full disclosure:** I don't write code from scratch by hand. It takes way too much time, and let's be honest — AI tools can handle most of the heavy lifting these days. I rely on them heavily and I'm completely upfront about it.
+I use AI tools as part of my development process and enjoy seeing what I can create with them.
 
-**Things I'm into**
-- AI & seeing what I can build with it
-- Rust
-- Games
-- Coffee (I spent half my paycheck on a coffee machine, so yes, it's serious)
+Interests
 
-**Featured project**
-- [GestureFlow](https://github.com/ouzckmk/GestureFlow) — simple touchpad gestures for Linux: volume, brightness, windows and more.
+- Linux & Open Source
+- AI
+- Rust & Python
+- Gaming
+- Coffee
 
-**Say hi**
-- [ouzckmk06@gmail.com](mailto:ouzckmk06@gmail.com)
+Featured Project
+
+- "GestureFlow" (https://github.com/ouzckmk) — Touchpad gestures for Linux.
