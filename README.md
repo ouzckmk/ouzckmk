@@ -1,22 +1,19 @@
-Hi, I'm Oğuzhan 👋
+### Hey, I'm Oğuzhan (just call me Ogi)
 
-I build small, practical open-source tools for Linux desktops —
-one gesture at a time — and I care about things that feel simple
-and just work.
+I'm here purely for fun — no grand roadmap, no pressure, just roaming around and tinkering with whatever catches my eye.
 
-## Featured Projects
+I love solving computer problems. If nothing's broken, I'll gladly break it myself. If it accidentally starts working again, I'll probably break it one more time just to be sure.
 
-### [GestureFlow](https://github.com/ouzckmk/GestureFlow)
-Low-latency Linux touchpad gesture daemon (Rust) and GTK3 configurator
-with evdev grab and smooth volume/brightness control.
+**Full disclosure:** I don't write code from scratch by hand. It takes way too much time, and let's be honest — AI tools can handle most of the heavy lifting these days. I rely on them heavily and I'm completely upfront about it.
 
-## Tech Stack
+**Things I'm into**
+- AI & seeing what I can build with it
+- Rust
+- Games
+- Coffee (I spent half my paycheck on a coffee machine, so yes, it's serious)
 
-Rust · Python · GTK3 · Linux · Wayland · evdev · Shell
+**Featured project**
+- [GestureFlow](https://github.com/ouzckmk/GestureFlow) — simple touchpad gestures for Linux: volume, brightness, windows and more.
 
-## Say hello
-
-Issues and feedback are welcome on my projects — reports with your
-distro, desktop environment, and logs help the most.
-
-Thanks for stopping by.
+**Say hi**
+- [ouzckmk06@gmail.com](mailto:ouzckmk06@gmail.com)
