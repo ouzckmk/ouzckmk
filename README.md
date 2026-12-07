@@ -1,8 +1,8 @@
-Hi, I'm Oğuzhan.
+Hi, I'm Oğuzhan 👋
 
 I build small, practical open-source tools for Linux desktops —
-interested in low-level input handling, Wayland, and making everyday
-workflows feel effortless.
+one gesture at a time — and I care about things that feel simple
+and just work.
 
 ## Featured Projects
 
@@ -14,9 +14,9 @@ with evdev grab and smooth volume/brightness control.
 
 Rust · Python · GTK3 · Linux · Wayland · evdev · Shell
 
-## Open Source
+## Say hello
 
-Issues and feedback are welcome — bug reports with your distro, desktop
-environment, and logs help the most.
+Issues and feedback are welcome on my projects — reports with your
+distro, desktop environment, and logs help the most.
 
 Thanks for stopping by.
