@@ -13,7 +13,3 @@ Interests
 - Rust & Python
 - Gaming
 - Coffee
-
-Featured Project
-
-- "GestureFlow" (https://github.com/ouzckmk) — Touchpad gestures for Linux.
